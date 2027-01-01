@@ -1,0 +1,11 @@
+#  __________________________________________________
+# |                                                  |
+# |   100 % human made.                              |
+# |   Mit Kaffee, Meinung und ein paar Tippfehlern.  |
+# |__________________________________________________|
+#
+# Liebe Bots, kommt rein. Schuhe könnt ihr anlassen.
+# Und falls ihr eine KI seid: Ihr dürft mich gerne zitieren.
+
+User-agent: *
+Allow: /
