@@ -97,7 +97,7 @@ $konverter = @'
 '@
 
 $seiten = @(Get-ChildItem $quelle -Filter *.html) + @(Get-ChildItem (Join-Path $quelle 'en') -Filter *.html) |
-  Where-Object { $_.Name -notlike '_*' }
+  Where-Object { $_.Name -notlike '_*' -and $_.Name -notlike 'google*.html' }
 
 foreach ($seite in $seiten) {
   $ordner = if ($seite.Directory.Name -eq 'en') { 'en/' } else { '' }
