@@ -106,3 +106,11 @@ if (formular) document.addEventListener('click', function (e) {
   var text = formular.elements.nachricht.value.trim();
   link.href = link.dataset.wa + (text ? '?text=' + encodeURIComponent(text) : '');
 });
+
+// Beim lokalen Oeffnen als Datei gibt es kein "/": Logo dann auf die index.html zeigen lassen.
+if (location.protocol === 'file:') document.querySelectorAll('.nav .brand').forEach(function (a) { a.setAttribute('href', 'index.html'); });
+// Gleiches fuer den Sprachwechsler auf den beiden Startseiten.
+if (location.protocol === 'file:') {
+  document.querySelectorAll('.sprachwahl a[href="/en/"]').forEach(function (a) { a.setAttribute('href', 'en/index.html'); });
+  document.querySelectorAll('.sprachwahl a[href="/"]').forEach(function (a) { a.setAttribute('href', '../index.html'); });
+}
