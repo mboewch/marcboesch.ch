@@ -1,96 +1,65 @@
 <!DOCTYPE html>
 <html lang="de-CH">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kontakt | Marc Bösch, SEO- &amp; GEO-Freelancer</title>
-  <link rel="canonical" href="https://marcboesch.ch/kontakt.html">
-  <link rel="alternate" hreflang="de-CH" href="https://marcboesch.ch/kontakt.html">
-  <link rel="alternate" hreflang="en-GB" href="https://marcboesch.ch/en/contact.html">
-  <link rel="alternate" hreflang="x-default" href="https://marcboesch.ch/kontakt.html">
-  <meta name="description" content="Kontakt zu Marc Bösch: Erstgespräch buchen, WhatsApp, Telefon, E-Mail oder Formular.">
-  <link rel="icon" href="images/logo.svg">
-  <link rel="stylesheet" href="style.css">
-  <link rel="alternate" type="text/markdown" href="https://marcboesch.ch/kontakt.md">
-  <script src="theme.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Marc B&ouml;sch &ndash; gesch&uuml;tzter Bereich</title>
+<link rel="icon" href="images/logo.svg">
+<style>
+@font-face { font-family:Inter; src:url(fonts/inter-latin.woff2) format("woff2"); font-weight:100 900; }
+* { box-sizing:border-box; margin:0; }
+body { min-height:100vh; display:grid; place-items:center; padding:20px; background:#111116; font-family:Inter, system-ui, sans-serif; }
+form { width:min(360px, 100%); background:#fff; border-radius:18px; padding:32px; display:grid; gap:16px; color:#1a1a1a; }
+h1 { font-size:1.3rem; }
+label { display:grid; gap:6px; font-size:.9rem; }
+input { font:inherit; padding:12px; border:1px solid #d6d6de; border-radius:10px; }
+button { font:inherit; font-weight:700; padding:13px; border:0; border-radius:100px; background:#111116; color:#fff; cursor:pointer; }
+p { color:#c4003f; font-size:.9rem; }
+[hidden] { display:none; }
+</style>
 </head>
 <body>
-
-<header class="hero seite-dunkel kompakt">
-  <div class="wrap">
-    <nav class="nav" aria-label="Hauptnavigation">
-      <a href="index.html" class="brand"><img src="images/logo.svg" alt="Marc Bösch, Startseite"></a>
-      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Menü öffnen"><span></span></button>
-      <div class="links" id="menu">
-        <a href="seo.html">SEO</a>
-        <a href="geo.html">GEO</a>
-        <a href="preise.html">Leistungen &amp; Preise</a>
-        <a href="ueber-mich.html">Über mich</a>
-      </div>
-      <div class="sprachwahl" role="group" aria-label="Sprache"><span aria-current="true">DE</span><a href="en/contact.html" hreflang="en-GB" lang="en-GB" title="English">EN</a></div>
-      <a href="kontakt.html" class="btn btn-outline" aria-current="page">Kontakt</a>
-    </nav>
-    <div class="hero-grid">
-      <div>
-    <h1>Kontakt</h1>
-    <p>Erzähl mir kurz, worum es geht. Du bekommst innert 24 Stunden eine Antwort.</p>
-      </div>
-      <img class="portrait" src="images/portrait.webp" alt="Marc Bösch">
-    </div>
-  </div>
-</header>
-
-<main>
-  <section class="wrap intro kontakt">
-    <div>
-      <h2>So erreichst du mich</h2>
-      <ul class="wege">
-        <li><a href="https://cal.com/marc-z1tjrn/30min" data-buchen><strong>Erstgespräch buchen</strong><span>30 Minuten zum Kennenlernen. Fachfragen klären wir im Sparring.</span></a></li>
-        <li><a href="https://wa.me/41774840378" target="_blank" rel="noopener"><strong>WhatsApp</strong><span>+41 77 484 03 78</span></a></li>
-        <li><a href="tel:+41774840378"><strong>Telefon</strong><span>+41 77 484 03 78</span></a></li>
-        <li><a href="mailto:hallo@marcboesch.ch"><strong>E-Mail</strong><span>hallo@marcboesch.ch</span></a></li>
-      </ul>
-    </div>
-    <form class="form" id="formular">
-      <h3>Der 1. Schritt zu mehr Wachstum: einfach schreiben!</h3>
-      <div class="row">
-        <label>Name<input type="text" name="name" autocomplete="name"></label>
-        <label>E-Mail<input type="email" name="email" autocomplete="email"></label>
-      </div>
-      <label>Nachricht<textarea name="nachricht" rows="4"></textarea></label>
-      <button type="submit" class="btn btn-dark">Nachricht absenden</button>
-      <small>Antwort innert 24 Stunden garantiert. 100% Senior-Expertise mit Haltung.</small>
-      <p class="notice" role="status" hidden>Dein E-Mail-Programm öffnet sich. Bitte sende die Nachricht dort ab. Klappt das nicht, schreib an hallo@marcboesch.ch.</p>
-    </form>
-  </section>
-
-  <section class="wrap quiz" id="quiz" data-formular hidden>
-    <h2 class="center">Noch unsicher?</h2>
-    <p class="center quiz-hinweis">Klick dich kurz durch, dann steht deine Anfrage oben im Formular.</p>
-    <div class="quiz-inhalt"></div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <h2>Lass uns über deine Ziele sprechen.</h2>
-    <div class="buttons">
-      <a href="https://cal.com/marc-z1tjrn/30min" class="btn btn-grey" data-buchen>Gespräch mit Marc buchen</a>
-      <a href="https://wa.me/41774840378" class="btn btn-outline" target="_blank" rel="noopener">WhatsApp schreiben</a>
-      <a href="tel:+41774840378" class="btn btn-outline">Anrufen</a>
-      <a href="mailto:hallo@marcboesch.ch" class="btn btn-outline">E-Mail schreiben</a>
-    </div>
-    <div class="legal">
-      <span>© <span class="jahr">2026</span> Marc Bösch</span>
-      <a href="impressum.html">Impressum</a>
-      <a href="datenschutz.html">Datenschutz</a>
-      <a href="https://www.linkedin.com/in/marcboesch/" target="_blank" rel="noopener me">LinkedIn</a>
-    </div>
-  </div>
-</footer>
-
-<script src="menu.js"></script>
-<script src="booking.js"></script>
-<script src="quiz.js"></script>
+<form id="login" hidden>
+  <h1>Diese Website ist noch gesch&uuml;tzt</h1>
+  <label>Benutzername<input name="user" autocomplete="username" required></label>
+  <label>Passwort<input name="pass" type="password" autocomplete="current-password" required></label>
+  <button type="submit">Anmelden</button>
+  <p role="alert" hidden>Benutzername oder Passwort stimmt nicht.</p>
+</form>
+<script>
+(function () {
+  var SALT = 'MQ7dFhWgs07+scTJiVLZDg==', IV = 'n1b/l25WoxdPsXmsoC9qhA==', DATA = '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', ITER = 600000;
+  var form = document.getElementById('login');
+  var fehler = form.querySelector('p');
+  function bytes(b64) { return Uint8Array.from(atob(b64), function (c) { return c.charCodeAt(0); }); }
+  function oeffnen(raw) {
+    return crypto.subtle.importKey('raw', raw, 'AES-CBC', false, ['decrypt'])
+      .then(function (k) { return crypto.subtle.decrypt({ name: 'AES-CBC', iv: bytes(IV) }, k, bytes(DATA)); })
+      .then(function (buf) {
+        var html = new TextDecoder('utf-8', { fatal: true }).decode(buf);
+        if (html.indexOf('<!DOCTYPE') !== 0) throw new Error('falsch');
+        sessionStorage.setItem('schluessel', btoa(String.fromCharCode.apply(null, new Uint8Array(raw))));
+        document.open(); document.write(html); document.close();
+        if (location.hash) setTimeout(function () {
+          var ziel = document.getElementById(location.hash.slice(1));
+          if (ziel) ziel.scrollIntoView();
+        }, 100);
+      });
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    fehler.hidden = true;
+    var geheim = new TextEncoder().encode(form.elements.user.value.trim().toLowerCase() + ':' + form.elements.pass.value);
+    crypto.subtle.importKey('raw', geheim, 'PBKDF2', false, ['deriveBits'])
+      .then(function (k) { return crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: bytes(SALT), iterations: ITER }, k, 256); })
+      .then(oeffnen)
+      .catch(function () { fehler.hidden = false; });
+  });
+  var gemerkt = sessionStorage.getItem('schluessel');
+  if (gemerkt) window.addEventListener('load', function () { oeffnen(bytes(gemerkt).buffer).catch(function () { sessionStorage.removeItem('schluessel'); form.hidden = false; }); });
+  else form.hidden = false;
+})();
+</script>
 </body>
 </html>

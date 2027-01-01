@@ -1,76 +1,65 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy | Marc Bösch</title>
-  <meta name="robots" content="noindex">
-  <link rel="icon" href="../images/logo.svg">
-  <link rel="stylesheet" href="../style.css">
-  <link rel="alternate" type="text/markdown" href="https://marcboesch.ch/en/privacy.md">
-  <script src="../theme.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Marc B&ouml;sch &ndash; protected area</title>
+<link rel="icon" href="../images/logo.svg">
+<style>
+@font-face { font-family:Inter; src:url(../fonts/inter-latin.woff2) format("woff2"); font-weight:100 900; }
+* { box-sizing:border-box; margin:0; }
+body { min-height:100vh; display:grid; place-items:center; padding:20px; background:#111116; font-family:Inter, system-ui, sans-serif; }
+form { width:min(360px, 100%); background:#fff; border-radius:18px; padding:32px; display:grid; gap:16px; color:#1a1a1a; }
+h1 { font-size:1.3rem; }
+label { display:grid; gap:6px; font-size:.9rem; }
+input { font:inherit; padding:12px; border:1px solid #d6d6de; border-radius:10px; }
+button { font:inherit; font-weight:700; padding:13px; border:0; border-radius:100px; background:#111116; color:#fff; cursor:pointer; }
+p { color:#c4003f; font-size:.9rem; }
+[hidden] { display:none; }
+</style>
 </head>
 <body>
-
-<header class="hero seite-dunkel kompakt">
-  <div class="wrap">
-    <nav class="nav" aria-label="Main navigation">
-      <a href="index.html" class="brand"><img src="../images/logo.svg" alt="Marc Bösch, home page"></a>
-      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span></button>
-      <div class="links" id="menu">
-        <a href="seo.html">SEO</a>
-        <a href="geo.html">GEO</a>
-        <a href="pricing.html">Services &amp; pricing</a>
-        <a href="about.html">About me</a>
-      </div>
-      <div class="sprachwahl" role="group" aria-label="Language"><a href="../datenschutz.html" hreflang="de-CH" lang="de-CH" title="Deutsch">DE</a><span aria-current="true">EN</span></div>
-      <a href="contact.html" class="btn btn-outline">Contact</a>
-    </nav>
-    <div class="hero-grid">
-      <div>
-    <h1>Privacy policy</h1>
-      </div>
-    </div>
-  </div>
-</header>
-
-<main>
-  <section class="wrap text">
-    <p>This policy describes which personal data is processed when you visit marcboesch.ch.</p>
-    <h2>Controller</h2>
-    <p>Marc Bösch, Weidlistrasse 49, 8356 Ettenhausen, Switzerland, <a href="mailto:hallo@marcboesch.ch">hallo@marcboesch.ch</a></p>
-    <h2>Hosting</h2>
-    <p>This website is provided via GitHub Pages, a service of GitHub, Inc. (USA). When you access it, GitHub processes technical data such as your IP address in order to deliver the page and keep the service secure. Data may be transferred to the USA in the process.</p>
-    <h2>Cookies and analytics</h2>
-    <p>This website itself does not set any cookies and does not use any analytics or tracking services. The fonts are loaded directly from this website. If you choose light or dark mode, that setting is stored only in your browser.</p>
-    <h2>Booking appointments</h2>
-    <p>You book appointments through Cal.com, a service of Cal.com, Inc. (USA). The calendar is only loaded when you open the booking window. In doing so, and when you book, Cal.com processes your details, such as your name, email address and technical data like your IP address, and may set its own cookies. The <a href="https://cal.com/privacy" target="_blank" rel="noopener">Cal.com privacy policy</a> applies.</p>
-    <h2>Getting in touch</h2>
-    <p>The contact form stores nothing on this website. It opens your email app, and your details are only transmitted once you send the message there. If you get in touch by email, phone or WhatsApp, your details are used to answer your enquiry. WhatsApp (Meta) privacy terms also apply to WhatsApp.</p>
-    <h2>Your rights</h2>
-    <p>You can request information about your personal data, and ask for it to be corrected or deleted. Write to <a href="mailto:hallo@marcboesch.ch">hallo@marcboesch.ch</a>.</p>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <h2>Let’s talk about your goals.</h2>
-    <div class="buttons">
-      <a href="https://cal.com/marc-z1tjrn/30min" class="btn btn-grey" data-buchen>Book a call with Marc</a>
-      <a href="https://wa.me/41774840378" class="btn btn-outline" target="_blank" rel="noopener">Message me on WhatsApp</a>
-      <a href="tel:+41774840378" class="btn btn-outline">Call</a>
-      <a href="mailto:hallo@marcboesch.ch" class="btn btn-outline">Send an email</a>
-    </div>
-    <div class="legal">
-      <span>© <span class="jahr">2026</span> Marc Bösch</span>
-      <a href="imprint.html">Imprint</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="https://www.linkedin.com/in/marcboesch/" target="_blank" rel="noopener me">LinkedIn</a>
-    </div>
-  </div>
-</footer>
-
-<script src="../menu.js"></script>
-<script src="../booking.js"></script>
+<form id="login" hidden>
+  <h1>This website is still protected</h1>
+  <label>Username<input name="user" autocomplete="username" required></label>
+  <label>Password<input name="pass" type="password" autocomplete="current-password" required></label>
+  <button type="submit">Sign in</button>
+  <p role="alert" hidden>Wrong username or password.</p>
+</form>
+<script>
+(function () {
+  var SALT = 'MQ7dFhWgs07+scTJiVLZDg==', IV = 'O+BORubU7952CtSnSZZSnw==', DATA = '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', ITER = 600000;
+  var form = document.getElementById('login');
+  var fehler = form.querySelector('p');
+  function bytes(b64) { return Uint8Array.from(atob(b64), function (c) { return c.charCodeAt(0); }); }
+  function oeffnen(raw) {
+    return crypto.subtle.importKey('raw', raw, 'AES-CBC', false, ['decrypt'])
+      .then(function (k) { return crypto.subtle.decrypt({ name: 'AES-CBC', iv: bytes(IV) }, k, bytes(DATA)); })
+      .then(function (buf) {
+        var html = new TextDecoder('utf-8', { fatal: true }).decode(buf);
+        if (html.indexOf('<!DOCTYPE') !== 0) throw new Error('falsch');
+        sessionStorage.setItem('schluessel', btoa(String.fromCharCode.apply(null, new Uint8Array(raw))));
+        document.open(); document.write(html); document.close();
+        if (location.hash) setTimeout(function () {
+          var ziel = document.getElementById(location.hash.slice(1));
+          if (ziel) ziel.scrollIntoView();
+        }, 100);
+      });
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    fehler.hidden = true;
+    var geheim = new TextEncoder().encode(form.elements.user.value.trim().toLowerCase() + ':' + form.elements.pass.value);
+    crypto.subtle.importKey('raw', geheim, 'PBKDF2', false, ['deriveBits'])
+      .then(function (k) { return crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: bytes(SALT), iterations: ITER }, k, 256); })
+      .then(oeffnen)
+      .catch(function () { fehler.hidden = false; });
+  });
+  var gemerkt = sessionStorage.getItem('schluessel');
+  if (gemerkt) window.addEventListener('load', function () { oeffnen(bytes(gemerkt).buffer).catch(function () { sessionStorage.removeItem('schluessel'); form.hidden = false; }); });
+  else form.hidden = false;
+})();
+</script>
 </body>
 </html>
